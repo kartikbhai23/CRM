@@ -32,6 +32,7 @@
   "DRAFT": "",
   "DRAFT — NOT AN OFFICIAL RECEIPT / ÉBAUCHE — PAS UN REÇU OFFICIEL": "",
   "Describe the evidence for this receipt: who issued it and where the record is kept.": "",
+  "Do Not Email": "",
   "Donor Name as Printed": "",
   "Download Original": "",
   "Each receipt is kept as its original PDF in the receipt register.": "",
@@ -143,10 +144,9 @@
   "Rows with no first or last name": "",
   "Rows with no group to add the person to": "",
   "Set the receipt archive folder in Report Settings before issuing receipts.": "",
+  "Single Parent": "",
   "Some records changed after the import": "",
   "Spot-Check a Few Families": "",
   "That receipt number, family-year or payment is already on an active receipt in the register.": "",
-  "The attached original must be a PDF file no larger than 20 MB.": "",
-  "The attached original must be a PDF file.": "",
-  "The family on this receipt no longer exists, so a replacement cannot be prepared from its gifts.": ""
+  "The attached original must be a PDF file no larger than 20 MB.": ""
 }

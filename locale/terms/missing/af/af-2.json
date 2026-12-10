@@ -1,4 +1,6 @@
 {
+  "The attached original must be a PDF file.": "",
+  "The family on this receipt no longer exists, so a replacement cannot be prepared from its gifts.": "",
   "The receipt PDF could not be saved in the receipt archive folder.": "",
   "The receipt archive folder cannot be a symbolic link.": "",
   "The receipt archive folder does not exist and cannot be created.": "",
@@ -33,6 +35,7 @@
   "Upload a receipt register export (.zip).": "",
   "Use this for a spoiled or mistaken receipt. To give the donor a corrected receipt, use Replace instead.": "",
   "Who issued the receipt, and where the original record is kept.": "",
+  "Youth": "",
   "every receipt ever numbered, cancelled ones included, with snapshots and covered payments": "",
   "fingerprints of the originals": "",
   "originals that were missing or damaged when this export ran": "",

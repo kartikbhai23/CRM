@@ -100,6 +100,11 @@
   "Describe the evidence for this receipt: who issued it and where the record is kept.": [
     "src/ChurchCRM/Service/CanadianDonationReceiptService.php:303"
   ],
+  "Do Not Email": [
+    "src/ChurchCRM/Service/BirthdayEmailService.php:91",
+    "src/ChurchCRM/Service/BirthdayEmailService.php:97",
+    "src/ChurchCRM/Service/PersonService.php:225"
+  ],
   "Donor Name as Printed": [
     "src/finance/views/receipts/import.php:61"
   ],
@@ -489,6 +494,9 @@
   "Set the receipt archive folder in Report Settings before issuing receipts.": [
     "src/ChurchCRM/Service/CanadianReceiptArchiveService.php:151"
   ],
+  "Single Parent": [
+    "src/mysql/install/Install.sql:717"
+  ],
   "Some records changed after the import": [
     "src/admin/views/import-batches.php:40"
   ],
@@ -620,5 +628,10 @@
   ],
   "Who issued the receipt, and where the original record is kept.": [
     "src/finance/views/receipts/import.php:85"
+  ],
+  "Youth": [
+    "src/ChurchCRM/Service/DemoGivingService.php:22",
+    "src/ChurchCRM/Volunteer/Service/VolunteerMinistryService.php:206",
+    "src/admin/demo/README-events.md:3"
   ]
 }
